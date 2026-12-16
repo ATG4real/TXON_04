@@ -86,7 +86,7 @@ superstore-sales-operations-dashboard/
 
 ## How to open it
 1. Download the dashboard file from the `dashboard` folder.
-2. Open it in **Power BI Desktop** (`.pbix`) or **Tableau Desktop / Tableau Public** (`.twbx`).
+2. Open it in **Microsoft Excel** (`.xlsx`) 
 3. Use the **Date, Region and Category** slicers to explore the data.
 
 ## Author
