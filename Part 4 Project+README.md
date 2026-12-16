@@ -3,7 +3,7 @@
 A clean, single-page interactive dashboard that brings together KPIs, a monthly trend, a category comparison and a regional breakdown, with filters so anyone can explore the data for quick decision-making.
 
 **Author:** Ayotomide Gbadamosi
-**Tool:** _Microsoft Excel _
+**Tool:** Microsoft Excel 
 **Data:** Superstore sales, 2015 to 2018
 
 ---
