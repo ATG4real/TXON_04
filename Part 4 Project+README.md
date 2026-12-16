@@ -9,7 +9,8 @@ A clean, single-page interactive dashboard that brings together KPIs, a monthly 
 ---
 
 ## Dashboard preview
-![Dashboard overview](Images/InteractiveDashboard.jpeg)
+![Dashboard overview](Images/Interactive%20Dashboard.jpeg) 
+
 
 ## What the dashboard shows
 **KPI cards**
