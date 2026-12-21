@@ -89,5 +89,7 @@ superstore-sales-operations-dashboard/
 2. Open it in **Microsoft Excel** (`.xlsx`) 
 3. Use the **Date, Region and Category** slicers to explore the data.
 
+LinkedIn Walkthrough: https://lnkd.in/p/ejyFaQ8K
+
 ## Author
 Ayotomide Gbadamosi
